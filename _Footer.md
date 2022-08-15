@@ -1,0 +1,1 @@
+My my_project_slug footer
